@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="thumbnail28.png" width="800">
+</p>
+
 # 🌿 LeafIris AI – Iris Species Detection using Decision Tree
 
 A machine learning web application that predicts Iris flower species based on leaf (sepal & petal) measurements using a Decision Tree classifier.
@@ -101,6 +105,12 @@ streamlit run app.py
 Contributions are welcome! Feel free to fork this repository and submit pull requests.
 
 ---
+
+## 🔗 Links
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/senthamil45)
+- 🌍 [Portfolio](https://senthamill.vercel.app/)
+- 💻 [GitHub](https://github.com/selvan-01/Iris-Classification-using-Decision-Tree.git)
 
 ## 📬 Contact
 
